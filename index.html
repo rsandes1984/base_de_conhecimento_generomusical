@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesquisa de Gênero Musical</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main>
+        <div class="container">
+            <p class="welcome-message">Seja Bem-Vindo(a)!</p>
+            <h1>Encontre seu Gênero Musical</h1>
+            <form id="search-form">
+                <input type="text" id="genre-input" placeholder="Digite um gênero: Rock, Samba, Pop..." required>
+                <button type="submit">Pesquisar</button>
+            </form>
+            <div id="results-container">
+                <div id="loading-container" style="display: none;">
+                    <p id="loading-text">Pesquisando...</p>
+                    <div class="progress-bar-container">
+                        <div id="progress-bar"></div>
+                    </div>
+                </div>
+                <div id="search-results"></div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Pesquisa Musical. Todos os direitos reservados. Rodrigo Sandes</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

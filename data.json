@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Rock",
+    "description": "Rock é um gênero musical popular que se desenvolveu durante e após a década de 1950. Suas raízes se encontram no rock and roll e no rockabilly, que emergiram e se definiram nos Estados Unidos.",
+    "artists": [
+      { "name": "Led Zeppelin", "url": "https://www.youtube.com/results?search_query=Led+Zeppelin" },
+      { "name": "The Beatles", "url": "https://www.youtube.com/results?search_query=The+Beatles" },
+      { "name": "Queen", "url": "https://www.youtube.com/results?search_query=Queen" }
+    ]
+  },
+  {
+    "name": "Samba",
+    "description": "Samba é um gênero musical brasileiro, bem como um estilo de dança, com raízes na África. É considerado uma das mais importantes manifestações culturais populares brasileiras e um símbolo da identidade nacional.",
+    "artists": [
+      { "name": "Cartola", "url": "https://www.youtube.com/results?search_query=Cartola" },
+      { "name": "Zeca Pagodinho", "url": "https://www.youtube.com/results?search_query=Zeca+Pagodinho" },
+      { "name": "Beth Carvalho", "url": "https://www.youtube.com/results?search_query=Beth+Carvalho" }
+    ]
+  },
+  {
+    "name": "Pop",
+    "description": "Música pop é um gênero da música popular que se originou em sua forma moderna em meados da década de 1950 nos Estados Unidos e no Reino Unido. Geralmente é vista como música que apela para um público amplo.",
+    "artists": [
+      { "name": "Michael Jackson", "url": "https://www.youtube.com/results?search_query=Michael+Jackson" },
+      { "name": "Madonna", "url": "https://www.youtube.com/results?search_query=Madonna" },
+      { "name": "Taylor Swift", "url": "https://www.youtube.com/results?search_query=Taylor+Swift" }
+    ]
+  },
+  {
+    "name": "Jazz",
+    "description": "Jazz é um gênero musical que se originou em comunidades afro-americanas de Nova Orleans, Estados Unidos, no final do século XIX e início do século XX, com suas raízes no blues e no ragtime.",
+    "artists": [
+      { "name": "Miles Davis", "url": "https://www.youtube.com/results?search_query=Miles+Davis" },
+      { "name": "Louis Armstrong", "url": "https://www.youtube.com/results?search_query=Louis+Armstrong" },
+      { "name": "John Coltrane", "url": "https://www.youtube.com/results?search_query=John+Coltrane" }
+    ]
+  }
+]
